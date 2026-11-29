@@ -77,7 +77,8 @@ I am a **Director of Engineering** at **Decathlon Digital**, where I lead teams 
 
 <!-- FEED:START -->
 <pre>
-* <b>30ec2b4</b> 2026-11-28 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/my-heat-pump-heating-curve-tuned-with-data/">My Heat Pump's Heating Curve, Tuned with Data</a>
+* <b>35ec92c</b> 2026-11-29 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/d1-olala-and-kev-4b-4-bit-can-a-chat-model-be-a-system-one/">LiquidAI d1, Olala and Kev-4B in 4-bit: Can a Chat Model Be a "System…</a>
+* <b>30ec2b4</b> 2026-11-28 (blog) <a href="https://blog.mornati.net/my-heat-pump-heating-curve-tuned-with-data/">My Heat Pump's Heating Curve, Tuned with Data</a>
 |\
 | * <b>8f29e0a</b> 2026-11-28 (toot) <a href="https://techhub.social/@mmornati/117693608645816786">A week ago I shared BREACH, a game to show how easy real attacks have…</a>
 |/
@@ -90,9 +91,6 @@ I am a **Director of Engineering** at **Decathlon Digital**, where I lead teams 
 | * <b>3f7a39d</b> 2026-11-19 (toot) <a href="https://techhub.social/@mmornati/117641855536542058">New project, new unpronounceable Greek name. I know, I know… but this…</a>
 |/
 * <b>8e07212</b> 2026-11-19 (blog) <a href="https://blog.mornati.net/paeon-an-on-call-colleague-for-my-home-server/">Paeon: an On-Call Colleague for My Home Server, Who Thinks Before…</a>
-|\
-| * <b>edf1c31</b> 2026-11-18 (toot) <a href="https://techhub.social/@mmornati/117639502307077216">When you maintain a plugin for a big project, every new release of that…</a>
-|/
 * <i>… older history on <a href="https://blog.mornati.net">blog.mornati.net</a></i>
 </pre>
 <!-- FEED:END -->
