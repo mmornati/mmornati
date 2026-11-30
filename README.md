@@ -77,7 +77,10 @@ I am a **Director of Engineering** at **Decathlon Digital**, where I lead teams 
 
 <!-- FEED:START -->
 <pre>
-* <b>35ec92c</b> 2026-11-29 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/d1-olala-and-kev-4b-4-bit-can-a-chat-model-be-a-system-one/">LiquidAI d1, Olala and Kev-4B in 4-bit: Can a Chat Model Be a "System…</a>
+| * <b>a1b3036</b> 2026-11-29 (HEAD -&gt; toots, toot) <a href="https://techhub.social/@mmornati/117701819707617822">Yes, another Greek name. I know. I can't stop. 😂 Meet Ichnos (ἴχνος…</a>
+|/
+* <b>b86c347</b> 2026-11-29 (blog) <a href="https://blog.mornati.net/ichnos-code-got-cheap-ci-did-not/">Code Got Cheap, CI Didn't: Ichnos Follows the Footprints of Your Tests</a>
+* <b>35ec92c</b> 2026-11-29 (blog) <a href="https://blog.mornati.net/d1-olala-and-kev-4b-4-bit-can-a-chat-model-be-a-system-one/">LiquidAI d1, Olala and Kev-4B in 4-bit: Can a Chat Model Be a "System…</a>
 * <b>30ec2b4</b> 2026-11-28 (blog) <a href="https://blog.mornati.net/my-heat-pump-heating-curve-tuned-with-data/">My Heat Pump's Heating Curve, Tuned with Data</a>
 |\
 | * <b>8f29e0a</b> 2026-11-28 (toot) <a href="https://techhub.social/@mmornati/117693608645816786">A week ago I shared BREACH, a game to show how easy real attacks have…</a>
@@ -87,10 +90,6 @@ I am a **Director of Engineering** at **Decathlon Digital**, where I lead teams 
 | * <b>f4af2ef</b> 2026-11-22 (toot) <a href="https://techhub.social/@mmornati/117662438770270606">As a kid I played Activision's "Hacker". Black screen, "LOGON PLEASE"…</a>
 |/
 * <b>3c05db2</b> 2026-11-22 (blog) <a href="https://blog.mornati.net/breach-a-new-hacking-game/">BREACH: a New Hacking Game, to Learn How Real Attacks Work</a>
-|\
-| * <b>3f7a39d</b> 2026-11-19 (toot) <a href="https://techhub.social/@mmornati/117641855536542058">New project, new unpronounceable Greek name. I know, I know… but this…</a>
-|/
-* <b>8e07212</b> 2026-11-19 (blog) <a href="https://blog.mornati.net/paeon-an-on-call-colleague-for-my-home-server/">Paeon: an On-Call Colleague for My Home Server, Who Thinks Before…</a>
 * <i>… older history on <a href="https://blog.mornati.net">blog.mornati.net</a></i>
 </pre>
 <!-- FEED:END -->
