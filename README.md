@@ -77,7 +77,9 @@ I am a **Director of Engineering** at **Decathlon Digital**, where I lead teams 
 
 <!-- FEED:START -->
 <pre>
-| * <b>a1b3036</b> 2026-11-29 (HEAD -&gt; toots, toot) <a href="https://techhub.social/@mmornati/117701819707617822">Yes, another Greek name. I know. I can't stop. 😂 Meet Ichnos (ἴχνος…</a>
+* <b>70a99ed</b> 2026-12-01 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/paeon-ten-days-on-call-what-real-alerts-taught-me/">Paeon, Ten Days On Call: 97 Incidents, a Few Real Problems, and Mostly…</a>
+|\
+| * <b>a1b3036</b> 2026-11-29 (toot) <a href="https://techhub.social/@mmornati/117701819707617822">Yes, another Greek name. I know. I can't stop. 😂 Meet Ichnos (ἴχνος…</a>
 |/
 * <b>b86c347</b> 2026-11-29 (blog) <a href="https://blog.mornati.net/ichnos-code-got-cheap-ci-did-not/">Code Got Cheap, CI Didn't: Ichnos Follows the Footprints of Your Tests</a>
 * <b>35ec92c</b> 2026-11-29 (blog) <a href="https://blog.mornati.net/d1-olala-and-kev-4b-4-bit-can-a-chat-model-be-a-system-one/">LiquidAI d1, Olala and Kev-4B in 4-bit: Can a Chat Model Be a "System…</a>
@@ -89,7 +91,6 @@ I am a **Director of Engineering** at **Decathlon Digital**, where I lead teams 
 |\
 | * <b>f4af2ef</b> 2026-11-22 (toot) <a href="https://techhub.social/@mmornati/117662438770270606">As a kid I played Activision's "Hacker". Black screen, "LOGON PLEASE"…</a>
 |/
-* <b>3c05db2</b> 2026-11-22 (blog) <a href="https://blog.mornati.net/breach-a-new-hacking-game/">BREACH: a New Hacking Game, to Learn How Real Attacks Work</a>
 * <i>… older history on <a href="https://blog.mornati.net">blog.mornati.net</a></i>
 </pre>
 <!-- FEED:END -->
