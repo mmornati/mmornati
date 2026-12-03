@@ -77,7 +77,9 @@ I am a **Director of Engineering** at **Decathlon Digital**, where I lead teams 
 
 <!-- FEED:START -->
 <pre>
-* <b>70a99ed</b> 2026-12-01 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/paeon-ten-days-on-call-what-real-alerts-taught-me/">Paeon, Ten Days On Call: 97 Incidents, a Few Real Problems, and Mostly…</a>
+* <b>cbc5d1b</b> 2026-12-03 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/velux-solar-shutters-and-frost-never-force-and-check-it-in-the-data/">Velux solar shutters and frost: never force, close before, open after</a>
+* <b>4b9b7ca</b> 2026-12-02 (blog) <a href="https://blog.mornati.net/one-valve-per-room-and-a-heat-pump-that-only-listens-to-demand/">One Valve per Room, and a Heat Pump That Only Listens to Demand</a>
+* <b>70a99ed</b> 2026-12-01 (blog) <a href="https://blog.mornati.net/paeon-ten-days-on-call-what-real-alerts-taught-me/">Paeon, Ten Days On Call: 97 Incidents, a Few Real Problems, and Mostly…</a>
 |\
 | * <b>a1b3036</b> 2026-11-29 (toot) <a href="https://techhub.social/@mmornati/117701819707617822">Yes, another Greek name. I know. I can't stop. 😂 Meet Ichnos (ἴχνος…</a>
 |/
@@ -86,10 +88,6 @@ I am a **Director of Engineering** at **Decathlon Digital**, where I lead teams 
 * <b>30ec2b4</b> 2026-11-28 (blog) <a href="https://blog.mornati.net/my-heat-pump-heating-curve-tuned-with-data/">My Heat Pump's Heating Curve, Tuned with Data</a>
 |\
 | * <b>8f29e0a</b> 2026-11-28 (toot) <a href="https://techhub.social/@mmornati/117693608645816786">A week ago I shared BREACH, a game to show how easy real attacks have…</a>
-|/
-* <b>219533f</b> 2026-11-28 (blog) <a href="https://blog.mornati.net/breach-one-week-later/">BREACH, One Week Later: Twelve Seasons, Your Own Home, and Forty-Six…</a>
-|\
-| * <b>f4af2ef</b> 2026-11-22 (toot) <a href="https://techhub.social/@mmornati/117662438770270606">As a kid I played Activision's "Hacker". Black screen, "LOGON PLEASE"…</a>
 |/
 * <i>… older history on <a href="https://blog.mornati.net">blog.mornati.net</a></i>
 </pre>
