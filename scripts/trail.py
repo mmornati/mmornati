@@ -49,6 +49,8 @@ LABELLED = 5                  # aid stations that get a caption, newest first, s
 LABEL_SPACING = 150           # min horizontal distance between captioned stations
 REST_DAYS = 7                 # this many days without contributions and the runner camps
 FAST_STREAK = 14              # a streak this long makes the runner speed up
+DRAW = 2.4                    # seconds for the ridge to draw itself before the runner starts
+PIT_STOP = 0.6                # seconds the runner pauses at each aid station
 
 SEASONS = {12: "winter", 1: "winter", 2: "winter", 3: "spring", 4: "spring", 5: "spring",
            6: "summer", 7: "summer", 8: "summer", 9: "autumn", 10: "autumn", 11: "autumn"}
@@ -113,6 +115,42 @@ def ridge_path(pts):
         mx = (x0 + x1) / 2
         d += f" C{mx:.1f},{y0:.1f} {mx:.1f},{y1:.1f} {x1:.1f},{y1:.1f}"
     return d
+
+
+def path_fractions(pts, steps=16):
+    """Fraction of the ridge's length reached at each point, so the runner can
+    pause exactly on an aid station. Samples the same curves ridge_path draws."""
+    acc, out = 0.0, [0.0]
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        mx = (x0 + x1) / 2
+        px, py = x0, y0
+        for k in range(1, steps + 1):
+            t = k / steps
+            u = 1 - t
+            bx = u ** 3 * x0 + 3 * u * u * t * mx + 3 * u * t * t * mx + t ** 3 * x1
+            by = u ** 3 * y0 + 3 * u * u * t * y0 + 3 * u * t * t * y1 + t ** 3 * y1
+            acc += math.hypot(bx - px, by - py)
+            px, py = bx, by
+        out.append(acc)
+    return [v / acc for v in out] if acc else out
+
+
+def pit_stops(fractions, stops, run_time):
+    """keyPoints/keyTimes for a runner that stops PIT_STOP seconds at each stop.
+    Returns (duration, keyPoints, keyTimes, {stop: arrival time})."""
+    stops = sorted(set(f for f in stops if 0 < f < 1))
+    dur = run_time + PIT_STOP * len(stops)
+    points, times, arrive, t, last = ["0"], ["0"], {}, 0.0, 0.0
+    for f in stops:
+        t += (f - last) * run_time
+        arrive[f] = t
+        points += [f"{f:.4f}", f"{f:.4f}"]
+        times += [f"{t / dur:.4f}", f"{(t + PIT_STOP) / dur:.4f}"]
+        t += PIT_STOP
+        last = f
+    points.append("1")
+    times.append("1")
+    return dur, ";".join(points), ";".join(times), arrive
 
 
 def place_labels(stations, reserved, char=6.2):
@@ -205,6 +243,13 @@ def render(weeks, posts, theme_name, season=None, mode=None):
       f'<stop offset="1" stop-color="{c["runner"]}" stop-opacity="0"/></linearGradient>'
       f'<clipPath id="frame"><rect width="{W}" height="{H}" rx="12"/></clipPath>'
       '</defs>')
+    a(f'<style>.draw{{stroke-dasharray:1 1}} .rise{{transform-box:fill-box;transform-origin:50% 100%}}'
+      f' @keyframes draw{{from{{stroke-dashoffset:1}}to{{stroke-dashoffset:0}}}}'
+      f' @keyframes rise{{from{{opacity:0;transform:scaleY(.2)}}to{{opacity:1;transform:none}}}}'
+      f' @media (prefers-reduced-motion:no-preference){{'
+      f'.draw{{animation:draw {DRAW}s cubic-bezier(.4,0,.2,1) both}}'
+      f' .rise{{animation:rise {DRAW}s cubic-bezier(.4,0,.2,1) both}}'
+      f' .snow{{animation:rise .6s ease-out {DRAW * .8:.1f}s both}}}}</style>')
     a('<g clip-path="url(#frame)">')
     a(f'<rect width="{W}" height="{H}" fill="url(#sky)"/>')
 
@@ -245,10 +290,15 @@ def render(weeks, posts, theme_name, season=None, mode=None):
       f'D+ {total:,} m</text>')
 
     # Terrain.
-    a(f'<path d="{area}" fill="url(#fill)"/>')
-    a(f'<path id="ridge" d="{ridge}" fill="none" stroke="{c["ridge"]}" stroke-width="2.5" '
+    a(f'<path class="rise" d="{area}" fill="url(#fill)"/>')
+    a(f'<path id="ridge" class="draw" pathLength="1" d="{ridge}" fill="none" stroke="{c["ridge"]}" stroke-width="2.5" '
       f'stroke-linejoin="round" stroke-linecap="round"/>')
     a(f'<line x1="{L}" x2="{L + iw}" y1="{CHART_BOTTOM}" y2="{CHART_BOTTOM}" stroke="{c["grid"]}"/>')
+
+    # The runner's timetable: it stops at every aid station.
+    fractions = path_fractions(pts)
+    run_time = 8 if mode == "fast" else 16
+    dur, key_points, key_times, arrive = pit_stops(fractions, [fractions[i] for i in by_week], run_time)
 
     # Aid stations.
     for i in by_week:
@@ -259,6 +309,15 @@ def render(weeks, posts, theme_name, season=None, mode=None):
         s = 4 if i in recent else 3
         a(f'<rect x="{x - s:.1f}" y="{y - s:.1f}" width="{2 * s}" height="{2 * s}" fill="{c["bg"]}" '
           f'stroke="{c["aid"]}" stroke-width="{2 if i in recent else 1.5}" transform="rotate(45 {x:.1f} {y:.1f})"/>')
+        if mode != "rest" and fractions[i] in arrive:
+            # The station lights up while the runner refuels there.
+            t0 = arrive[fractions[i]] / dur
+            t1 = (arrive[fractions[i]] + PIT_STOP) / dur
+            a(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="none" stroke="{c["aid"]}" stroke-width="2" opacity="0">'
+              f'<animate attributeName="r" values="5;5;16;16" keyTimes="0;{t0:.4f};{t1:.4f};1" dur="{dur:.2f}s" '
+              f'begin="{DRAW}s" repeatCount="indefinite"/>'
+              f'<animate attributeName="opacity" values="0;0;.9;0;0" keyTimes="0;{t0:.4f};{t0 + 0.0001:.4f};{t1:.4f};1" '
+              f'dur="{dur:.2f}s" begin="{DRAW}s" repeatCount="indefinite"/></circle>')
     for x, label, row in labels:
         y = CHART_BOTTOM + 16 + row * 14
         a(f'<text x="{x:.1f}" y="{y}" fill="{c["muted"]}" font-size="10" text-anchor="middle">'
@@ -287,7 +346,7 @@ def render(weeks, posts, theme_name, season=None, mode=None):
         for i in sorted(peaks, key=lambda i: pts[i][1])[:5]:
             x, y = pts[i]
             a(f'<path d="M{x - 13:.1f},{y + 9:.1f} Q{x:.1f},{y - 5:.1f} {x + 13:.1f},{y + 9:.1f} '
-              f'L{x + 6:.1f},{y + 5:.1f} L{x:.1f},{y + 10:.1f} L{x - 6:.1f},{y + 5:.1f} Z" fill="#ffffff" '
+              f'L{x + 6:.1f},{y + 5:.1f} L{x:.1f},{y + 10:.1f} L{x - 6:.1f},{y + 5:.1f} Z" class="rise snow" fill="#ffffff" '
               f'stroke="{c["ridge"]}" stroke-width=".6" stroke-opacity=".4"/>')
 
     # Falling snow, petals or leaves.
@@ -326,11 +385,14 @@ def render(weeks, posts, theme_name, season=None, mode=None):
         # Runner with head torch, looping along the ridge; faster with a light trail when on a streak.
         tail = (f'<path d="M-6,-3 L-46,0 L-6,3 Z" fill="url(#beam)" transform="scale(-1,1)"/>'
                 if mode == "fast" else "")
-        a('<g>'
+        # It waits off-stage until the ridge has drawn itself.
+        a('<g opacity="0">'
           f'<circle r="28" fill="url(#glow)"/>{tail}'
           f'<path d="M4,-2 L34,-13 L34,9 Z" fill="url(#beam)"/>'
           f'<circle r="5" fill="{c["runner"]}" stroke="{c["bg"]}" stroke-width="2"/>'
-          f'<animateMotion dur="{8 if mode == "fast" else 16}s" repeatCount="indefinite" rotate="auto" calcMode="linear">'
+          f'<set attributeName="opacity" to="1" begin="{DRAW}s" fill="freeze"/>'
+          f'<animateMotion dur="{dur:.2f}s" begin="{DRAW}s" repeatCount="indefinite" rotate="auto" calcMode="linear" '
+          f'keyPoints="{key_points}" keyTimes="{key_times}">'
           f'{xlink}</animateMotion></g>')
 
     # Stats strip, like the summary screen of a GPS watch.

@@ -88,9 +88,17 @@ def render(medals, theme):
     a('<title id="t">Finisher medals: ' + escape("; ".join(f"{t} {e} {cap} ({s})" for t, e, cap, s, _ in medals)) + '</title>')
     a('<defs><radialGradient id="shine" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".55"/>'
       '<stop offset=".5" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>')
+    # Medals drop onto the wall one by one, then keep swinging (the swing is SMIL, on an inner group).
+    a('<style>@keyframes drop{0%{transform:translateY(-260px);opacity:0}55%{transform:translateY(10px);opacity:1}'
+      '75%{transform:translateY(-6px)}90%{transform:translateY(2px)}100%{transform:none}}'
+      ' @keyframes fade{from{opacity:0}to{opacity:1}}'
+      ' @media (prefers-reduced-motion:no-preference){.drop{animation:drop 1.1s cubic-bezier(.3,0,.3,1) both}'
+      ' .cap{animation:fade .6s ease-out both}}</style>')
     for i, (title, big, caption, subject, metal) in enumerate(medals):
         cx = col * i + col / 2
         delay = 0.15 * i
+        land = 0.25 + 0.22 * i
+        a(f'<g class="drop" style="animation-delay:{land:.2f}s">')
         # Ribbon, then the medal hanging from it, swinging gently.
         a(f'<g><animateTransform attributeName="transform" type="rotate" values="-2 {cx:.1f} 10;2 {cx:.1f} 10;-2 {cx:.1f} 10" '
           f'dur="{4 + i % 3}s" begin="{delay:.2f}s" repeatCount="indefinite"/>')
@@ -102,10 +110,11 @@ def render(medals, theme):
         size = 19 if len(big) <= 6 else 16
         a(f'<text x="{cx:.1f}" y="124" fill="#1a1200" font-size="{size}" font-weight="800" text-anchor="middle">{escape(big)}</text>'
           f'<text x="{cx:.1f}" y="142" fill="#1a1200" font-size="8.5" text-anchor="middle" opacity=".8">{escape(caption)}</text>')
-        a('</g>')
+        a('</g></g>')
+        a(f'<g class="cap" style="animation-delay:{land + 0.6:.2f}s">')
         a(f'<text x="{cx:.1f}" y="204" fill="{c["fg"]}" font-size="12" font-weight="800" text-anchor="middle" letter-spacing="1.5">{title}</text>')
         name = subject if len(subject) <= 24 else subject[:23] + "…"
-        a(f'<text x="{cx:.1f}" y="221" fill="{c["muted"]}" font-size="9.5" text-anchor="middle">{escape(name)}</text>')
+        a(f'<text x="{cx:.1f}" y="221" fill="{c["muted"]}" font-size="9.5" text-anchor="middle">{escape(name)}</text></g>')
     a('</svg>')
     return "\n".join(out)
 

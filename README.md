@@ -12,18 +12,24 @@
 
 ---
 
-### 🏛️ Engineering Leadership & Culture
-I am a **Director of Engineering** at **Decathlon Digital**, where I lead teams in building global omnichannel experiences. My leadership philosophy is rooted in **Happiness-Driven Development**, autonomy, and radical technical excellence.
+### 📋 Race Briefing
+> **Runner:** Director of Engineering at **Decathlon Digital**, leading teams that build global omnichannel experiences.<br>
+> **Race strategy:** **Happiness-Driven Development**, autonomy and radical technical excellence.
+
+<details>
+<summary><b>🏛️ How I run the race</b> · leadership &amp; culture</summary>
 
 - 🌍 **Scaling Platforms:** Orchestrating high-traffic systems across the global Decathlon ecosystem.
 - 🧘 **Culture First:** Believer in psychological safety as the primary driver for high-performing teams.
 - 🧪 **Vibe Coding:** Experimenting with AI-orchestrated development and "Zero-to-One" prototyping.
-- 🧰 **AI Toolkit:** `Claude Code` · `Cursor` · `GitHub Copilot` · `MCP Toolbox` — actively shipping with them.
+- 🧰 **AI Toolkit:** `Claude Code` · `Cursor` · `GitHub Copilot` · `MCP Toolbox`, actively shipping with them.
+
+</details>
 
 ---
 
-### 🕒 What I'm doing "Now"
-*Inspired by the [Sivers Now page](https://nownownow.com/about) concept.*
+### 📍 Current Leg
+*What I'm doing [now](https://nownownow.com/about).*
 
 - 🛡️ **Cyber Code Academy:** Building a secure Python sandbox for educational purposes.
 - 🏠 **Smart Home:** Enhancing my [Hitachi CSNET Home integration](https://github.com/mmornati/home-assistant-csnet-home) for the Home Assistant community.
@@ -64,11 +70,14 @@ I am a **Director of Engineering** at **Decathlon Digital**, where I lead teams 
 
 ---
 
-### 🛠️ The Architect's Toolkit
-| **Backend & Architecture** | **DevOps & Cloud** | **Automation & Fun** |
-| :--- | :--- | :--- |
-| ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) | ![K8s](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=flat-square&logo=terraform&logoColor=white) | ![HomeAssistant](https://img.shields.io/badge/Home_Assistant-41BDF5?style=flat-square&logo=home-assistant&logoColor=white) |
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Quarkus](https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=quarkus&logoColor=white) | ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white) | ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) |
+### 🎒 Drop Bag
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dropbag/dropbag-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/dropbag/dropbag-light.svg" />
+    <img src="./assets/dropbag/dropbag-dark.svg" alt="My toolkit packed as luggage tags in a race drop bag: backend and architecture, DevOps and cloud, AI and automation" width="100%" />
+  </picture>
+</p>
 
 ---
 
@@ -94,14 +103,34 @@ I am a **Director of Engineering** at **Decathlon Digital**, where I lead teams 
 
 ---
 
-### 📫 Let's Connect
-<p align="left">
-<a href="https://www.linkedin.com/in/marcomornati/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="marcomornati" height="30" width="40" /></a>
-<a href="https://techhub.social/@mmornati" target="blank"><img align="center" src="https://cdn.simpleicons.org/mastodon/6364FF" alt="mmornati" height="30" width="40" /></a>
-<a href="https://medium.com/@mmornati" target="blank"><img align="center" src="https://cdn.simpleicons.org/medium/000000" alt="mmornati" height="30" width="40" /></a>
-<a href="https://github.com/mmornati" target="blank"><img align="center" src="https://cdn.simpleicons.org/github/181717" alt="mmornati" height="30" width="40" /></a>
+### 🏁 Finish Line
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/finish/finish-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/finish/finish-light.svg" />
+    <img src="./assets/finish/finish-dark.svg" alt="Finish arch: the tape snaps and the race clock shows the years since I joined GitHub. Move People Through the Wonders of Sport, proudly part of Decathlon Digital." width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-  <i>“Move People Through the Wonders of Sport” — 🏃‍♂️ Proudly part of Decathlon Digital.</i>
+  <a href="https://www.linkedin.com/in/marcomornati/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/finish/cp-linkedin-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/finish/cp-linkedin-light.svg" />
+    <img src="./assets/finish/cp-linkedin-dark.svg" alt="LinkedIn" width="200" />
+  </picture></a>
+  <a href="https://techhub.social/@mmornati" rel="me"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/finish/cp-mastodon-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/finish/cp-mastodon-light.svg" />
+    <img src="./assets/finish/cp-mastodon-dark.svg" alt="Mastodon" width="200" />
+  </picture></a>
+  <a href="https://blog.mornati.net"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/finish/cp-blog-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/finish/cp-blog-light.svg" />
+    <img src="./assets/finish/cp-blog-dark.svg" alt="Blog" width="200" />
+  </picture></a>
+  <a href="https://medium.com/@mmornati"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/finish/cp-medium-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/finish/cp-medium-light.svg" />
+    <img src="./assets/finish/cp-medium-dark.svg" alt="Medium" width="200" />
+  </picture></a>
 </p>
