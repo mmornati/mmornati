@@ -31,7 +31,10 @@ from html import escape
 from trail import FONT
 
 API = "https://intervals.icu/api/v1/athlete/{athlete}/{path}"
-ACTIVITY_FIELDS = "start_date_local,type,name,distance,moving_time,total_elevation_gain,icu_training_load,race,sub_type"
+ACTIVITY_FIELDS = ("start_date_local,type,name,distance,moving_time,total_elevation_gain,icu_training_load,"
+                   "race,sub_type,tags")
+RACE_TAGS = {"race", "course"}                   # Intervals.icu tags that also mark a race
+RACE_MARK = "🏁"                                  # ... and so does this in the activity name
 FOOT = {"Run", "TrailRun", "VirtualRun", "Hike"}   # sports that count as the "ultra"
 RACE_YEARS = 5                                     # how far back races are looked up
 MAX_RACES = 5
@@ -91,7 +94,10 @@ def race_name(a):
 
 
 def is_race(a):
-    return bool(a.get("race")) or a.get("sub_type") == "RACE"
+    """Intervals.icu's race flag, a race tag, or a chequered flag in the name."""
+    tags = {t.lower() for t in (a.get("tags") or [])}
+    return (bool(a.get("race")) or a.get("sub_type") == "RACE" or bool(tags & RACE_TAGS)
+            or RACE_MARK in (a.get("name") or ""))
 
 
 def summarise(activities, wellness, weeks):
@@ -168,7 +174,7 @@ def header(a, c, sub):
 
 def medal(a, c, x, race, metal, delay):
     when = date.fromisoformat(race["date"])
-    name = race["name"] if len(race["name"]) <= 26 else race["name"][:25] + "…"
+    name = race["name"] if len(race["name"]) <= 32 else race["name"][:31] + "…"
     a(f'<g class="drop" style="animation-delay:{delay:.2f}s">'
       f'<path d="M{x - 12},{MEDALS_Y} L{x - 4},{MEDALS_Y + 26} L{x + 4},{MEDALS_Y + 26} L{x + 12},{MEDALS_Y} Z" fill="{c["race"]}"/>'
       f'<circle cx="{x}" cy="{MEDALS_Y + 44}" r="20" fill="{metal}"/>'
