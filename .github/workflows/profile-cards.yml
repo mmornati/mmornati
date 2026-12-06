@@ -2,7 +2,7 @@ name: Marco OS profile cards
 
 on:
   schedule:
-    - cron: "30 3 * * *" # 03:30 UTC = 05:30 Paris
+    - cron: "30 */3 * * *" # every 3 hours, so the massif light follows the sun over Paris
   workflow_dispatch:
   push:
     branches:
@@ -39,8 +39,15 @@ jobs:
         run: |
           python3 scripts/massif.py --out assets/massif
           python3 scripts/medals.py --out assets/medals
-      - name: Race bib
-        run: python3 scripts/bib.py --out assets/bib
+      - name: Race bib and drop bag
+        run: |
+          python3 scripts/bib.py --out assets/bib
+          python3 scripts/dropbag.py --out assets/dropbag
+      - name: Finish line
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+        run: python3 scripts/finish.py --out assets/finish
       - name: Commit & Push
         run: |
           git config user.name github-actions

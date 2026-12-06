@@ -12,7 +12,8 @@ Usage:
 import argparse
 import math
 import os
-from datetime import date, datetime
+from datetime import date, datetime, timezone
+from zoneinfo import ZoneInfo
 from html import escape
 
 from gh import fetch_repos
@@ -33,6 +34,38 @@ LANES = [112, 172, 232, 292, 352]   # summit rows, so labels never collide
 MIN_GAP = 175                       # min distance between summits sharing a row
 SUMMITS = 12                        # most-starred repos that make it onto the map
 METRES_PER_STAR = 10
+HOME = (48.85, 2.35, "Europe/Paris")  # where the light on the map comes from
+
+# Light that washes the map, by sun phase: (colour, opacity).
+LIGHT = {"night": ("#1d3b8f", .22), "blue": ("#5b7bd6", .16), "golden": ("#ff9a3c", .22), "day": ("#fff3c4", .10)}
+
+
+def sun(now=None, lat=HOME[0], lon=HOME[1]):
+    """Approximate solar elevation and azimuth (degrees, azimuth clockwise from north)."""
+    now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    n = now.timetuple().tm_yday
+    g = math.tau / 365 * (n - 1 + (now.hour - 12) / 24)
+    decl = (0.006918 - 0.399912 * math.cos(g) + 0.070257 * math.sin(g) - 0.006758 * math.cos(2 * g)
+            + 0.000907 * math.sin(2 * g) - 0.002697 * math.cos(3 * g) + 0.00148 * math.sin(3 * g))
+    eqtime = 229.18 * (0.000075 + 0.001868 * math.cos(g) - 0.032077 * math.sin(g)
+                       - 0.014615 * math.cos(2 * g) - 0.040849 * math.sin(2 * g))
+    solar_min = now.hour * 60 + now.minute + eqtime + 4 * lon
+    ha = math.radians(solar_min / 4 - 180)
+    phi = math.radians(lat)
+    cos_zen = math.sin(phi) * math.sin(decl) + math.cos(phi) * math.cos(decl) * math.cos(ha)
+    zen = math.acos(max(-1, min(1, cos_zen)))
+    az = math.degrees(math.atan2(math.sin(ha), math.cos(ha) * math.sin(phi) - math.tan(decl) * math.cos(phi))) + 180
+    return 90 - math.degrees(zen), az % 360
+
+
+def phase(elev, az):
+    if elev < -6:
+        return "night", "night on the massif"
+    if elev < 0:
+        return "blue", "blue hour" + (" before dawn" if az < 180 else " after sunset")
+    if elev < 8:
+        return "golden", "golden hour · " + ("sunrise" if az < 180 else "sunset")
+    return "day", "full daylight"
 
 
 def year_frac(iso):
@@ -66,7 +99,14 @@ def contour(cx, cy, rad, seed):
     return d + "Z"
 
 
-def render(repos, theme):
+def light(now=None):
+    elev, az = sun(now)
+    name, label = phase(elev, az)
+    local = (now or datetime.now(timezone.utc)).astimezone(ZoneInfo(HOME[2]))
+    return {"elev": elev, "az": az, "phase": name, "label": f"{local:%H:%M} Paris · {label}"}
+
+
+def render(repos, theme, sky=None):
     c = THEMES[theme]
     public = [r for r in repos if not r["isPrivate"] and r["stargazerCount"] > 0]
     peaks = sorted(public, key=lambda r: -r["stargazerCount"])[:SUMMITS]
@@ -83,7 +123,15 @@ def render(repos, theme):
     a('<title id="t">The Mornati Massif</title>')
     a('<desc id="d">Topographic map of public repositories. Summits: '
       + escape(", ".join(f'{p["name"]} {p["stargazerCount"] * METRES_PER_STAR} m' for p, _, _ in placed)) + '</desc>')
-    a(f'<defs><clipPath id="frame"><rect width="{W}" height="{H}" rx="12"/></clipPath></defs>')
+    sky = sky or light()
+    # The light comes from the sun's (or moon's) side of the map: north is up, east is right.
+    rad = math.radians(sky["az"] if sky["phase"] != "night" else (sky["az"] + 180) % 360)
+    lx, ly = 0.5 + 0.55 * math.sin(rad), 0.5 - 0.55 * math.cos(rad)
+    tint, strength = LIGHT[sky["phase"]]
+    a(f'<defs><clipPath id="frame"><rect width="{W}" height="{H}" rx="12"/></clipPath>'
+      f'<radialGradient id="light" cx="{lx:.2f}" cy="{ly:.2f}" r=".9">'
+      f'<stop offset="0" stop-color="{tint}" stop-opacity="{strength}"/>'
+      f'<stop offset="1" stop-color="{tint}" stop-opacity="0"/></radialGradient></defs>')
     a(f'<style>.lbl{{paint-order:stroke;stroke:{c["halo"]};stroke-width:4px;stroke-linejoin:round}}</style>')
     a('<g clip-path="url(#frame)">')
     a(f'<rect width="{W}" height="{H}" fill="{c["bg"]}"/>')
@@ -94,6 +142,8 @@ def render(repos, theme):
         a(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{TOP - 10}" y2="{AXIS - 14}" stroke="{c["grid"]}"/>')
     for y in range(TOP + 20, AXIS - 14, 60):
         a(f'<line x1="{L}" x2="{W - R}" y1="{y}" y2="{y}" stroke="{c["grid"]}"/>')
+
+    a(f'<rect width="{W}" height="{H}" fill="url(#light)"/>')
 
     # Contours, biggest rings first so smaller summits draw on top.
     for p, x, y in sorted(placed, key=lambda t: -t[0]["stargazerCount"]):
@@ -133,6 +183,19 @@ def render(repos, theme):
         a(f'<text x="{x_of(y):.1f}" y="{AXIS + 10}" fill="{c["muted"]}" font-size="10" text-anchor="middle">{y}</text>')
     a(f'<text x="{W - R - 48}" y="34" fill="{c["height"]}" font-size="14" font-weight="800" text-anchor="end">'
       f'D+ {total_m:,} m</text>')
+    # Sun or moon glyph and the local time the map was lit for.
+    gx = W - R - 48 - len(sky["label"]) * 6.6 - 14
+    if sky["phase"] == "night":
+        glyph = (f'<circle cx="{gx:.1f}" cy="48" r="6" fill="{c["fg"]}" opacity=".85"/>'
+                 f'<circle cx="{gx + 3:.1f}" cy="46" r="5.4" fill="{c["bg"]}"/>')
+    else:
+        col = {"day": "#ffc53d", "golden": "#ff9a3c", "blue": "#8fa8ff"}[sky["phase"]]
+        rays = "".join(f'<line x1="{gx + 7.5 * math.cos(k * math.pi / 4):.1f}" y1="{48 + 7.5 * math.sin(k * math.pi / 4):.1f}" '
+                       f'x2="{gx + 10 * math.cos(k * math.pi / 4):.1f}" y2="{48 + 10 * math.sin(k * math.pi / 4):.1f}" '
+                       f'stroke="{col}" stroke-width="1.4" stroke-linecap="round"/>' for k in range(8))
+        glyph = f'<circle cx="{gx:.1f}" cy="48" r="4.5" fill="{col}"/>{rays}'
+    a(glyph)
+    a(f'<text x="{W - R - 48}" y="52" fill="{c["muted"]}" font-size="11" text-anchor="end">{escape(sky["label"])}</text>')
     a('</g></svg>')
     return "\n".join(out)
 
@@ -141,13 +204,16 @@ def main():
     p = argparse.ArgumentParser()
     p.add_argument("--user", default=os.environ.get("GITHUB_USER", "mmornati"))
     p.add_argument("--out", default="assets/massif")
+    p.add_argument("--at", help="preview the light at an ISO time, e.g. 2026-06-21T21:30+02:00")
     args = p.parse_args()
+    p_at = args.at and datetime.fromisoformat(args.at)
     repos = fetch_repos(args.user, os.environ["GITHUB_TOKEN"])
+    sky = light(p_at)
     os.makedirs(args.out, exist_ok=True)
     for theme in THEMES:
         path = os.path.join(args.out, f"massif-{theme}.svg")
         with open(path, "w") as f:
-            f.write(render(repos, theme))
+            f.write(render(repos, theme, sky))
         print(f"wrote {path}")
 
 
