@@ -48,6 +48,19 @@
 
 ---
 
+### 🏃 Real-World Ultra
+<sub>The same twelve months, off the keyboard: Garmin runs synced through <a href="https://intervals.icu">Intervals.icu</a>, weekly climbing against weekly commits.</sub>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ultra/ultra-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ultra/ultra-light.svg" />
+    <img src="./assets/ultra/ultra-dark.svg" alt="My last twelve months of running: weekly elevation gain as bars against weekly GitHub contributions, with distance, elevation, outings, training load, fitness and official race medals" width="100%" />
+  </picture>
+</p>
+
+---
+
 ### 🗺️ The Mornati Massif
 <p align="center">
   <picture>
