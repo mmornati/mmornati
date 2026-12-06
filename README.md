@@ -99,7 +99,9 @@
 
 <!-- FEED:START -->
 <pre>
-| * <b>f30ec29</b> 2026-12-05 (HEAD -&gt; toots, toot) <a href="https://techhub.social/@mmornati/117733303787283614">AI changed the way I make slides. I stopped fighting with slide…</a>
+* <b>ef19c0f</b> 2026-12-06 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/peitho-slides-as-code-review-loop-for-coding-agents/">AI Writes My Slides in Minutes. Fixing One Word Shouldn't Rewrite the…</a>
+|\
+| * <b>f30ec29</b> 2026-12-05 (toot) <a href="https://techhub.social/@mmornati/117733303787283614">AI changed the way I make slides. I stopped fighting with slide…</a>
 | * <b>a4c68c0</b> 2026-12-04 (toot) <a href="https://techhub.social/@mmornati/117726631696697315">New post: open core (free edition + paid Enterprise tier with SSO…</a>
 |/
 * <b>c96e223</b> 2026-12-04 (blog) <a href="https://blog.mornati.net/open-source-plus-enterprise-a-model-ai-puts-under-pressure/">Open source + Enterprise: a business model AI puts under pressure</a>
@@ -109,7 +111,6 @@
 |\
 | * <b>a1b3036</b> 2026-11-29 (toot) <a href="https://techhub.social/@mmornati/117701819707617822">Yes, another Greek name. I know. I can't stop. 😂 Meet Ichnos (ἴχνος…</a>
 |/
-* <b>b86c347</b> 2026-11-29 (blog) <a href="https://blog.mornati.net/ichnos-code-got-cheap-ci-did-not/">Code Got Cheap, CI Didn't: Ichnos Follows the Footprints of Your Tests</a>
 * <i>… older history on <a href="https://blog.mornati.net">blog.mornati.net</a></i>
 </pre>
 <!-- FEED:END -->
