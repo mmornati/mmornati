@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="t d" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace">
 <title id="t">The Mornati Massif</title>
 <desc id="d">Topographic map of public repositories. Summits: docker-mock-rpmbuilder 620 m, springboot-osgi-sample 420 m, ruby-noise-detection 320 m, ai-running-coach 290 m, home-assistant-csnet-home 170 m, graft 120 m, docker-ghostblog 100 m, gphoto2proton 90 m, nexus-dev 80 m, django-widgets 70 m, epomodoro 60 m</desc>
-<defs><clipPath id="frame"><rect width="960" height="440" rx="12"/></clipPath><radialGradient id="light" cx="0.05" cy="0.82" r=".9"><stop offset="0" stop-color="#5b7bd6" stop-opacity="0.16"/><stop offset="1" stop-color="#5b7bd6" stop-opacity="0"/></radialGradient></defs>
+<defs><clipPath id="frame"><rect width="960" height="440" rx="12"/></clipPath><radialGradient id="light" cx="0.05" cy="0.81" r=".9"><stop offset="0" stop-color="#5b7bd6" stop-opacity="0.16"/><stop offset="1" stop-color="#5b7bd6" stop-opacity="0"/></radialGradient></defs>
 <style>.lbl{paint-order:stroke;stroke:#fbfcf8;stroke-width:4px;stroke-linejoin:round}</style>
 <g clip-path="url(#frame)">
 <rect width="960" height="440" fill="#fbfcf8"/>
@@ -128,5 +128,5 @@
 <text x="795.0" y="414" fill="#59636e" font-size="10" text-anchor="middle">2025</text>
 <text x="852" y="34" fill="#a0522d" font-size="14" font-weight="800" text-anchor="end">D+ 2,340 m</text>
 <circle cx="600.4" cy="48" r="4.5" fill="#8fa8ff"/><line x1="607.9" y1="48.0" x2="610.4" y2="48.0" stroke="#8fa8ff" stroke-width="1.4" stroke-linecap="round"/><line x1="605.7" y1="53.3" x2="607.5" y2="55.1" stroke="#8fa8ff" stroke-width="1.4" stroke-linecap="round"/><line x1="600.4" y1="55.5" x2="600.4" y2="58.0" stroke="#8fa8ff" stroke-width="1.4" stroke-linecap="round"/><line x1="595.1" y1="53.3" x2="593.3" y2="55.1" stroke="#8fa8ff" stroke-width="1.4" stroke-linecap="round"/><line x1="592.9" y1="48.0" x2="590.4" y2="48.0" stroke="#8fa8ff" stroke-width="1.4" stroke-linecap="round"/><line x1="595.1" y1="42.7" x2="593.3" y2="40.9" stroke="#8fa8ff" stroke-width="1.4" stroke-linecap="round"/><line x1="600.4" y1="40.5" x2="600.4" y2="38.0" stroke="#8fa8ff" stroke-width="1.4" stroke-linecap="round"/><line x1="605.7" y1="42.7" x2="607.5" y2="40.9" stroke="#8fa8ff" stroke-width="1.4" stroke-linecap="round"/>
-<text x="852" y="52" fill="#59636e" font-size="11" text-anchor="end">16:50 Paris · blue hour after sunset</text>
+<text x="852" y="52" fill="#59636e" font-size="11" text-anchor="end">16:55 Paris · blue hour after sunset</text>
 </g></svg>
