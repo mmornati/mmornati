@@ -39,6 +39,12 @@ jobs:
         run: |
           python3 scripts/massif.py --out assets/massif
           python3 scripts/medals.py --out assets/medals
+      - name: Real-world ultra
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+          INTERVALS_API_KEY: ${{ secrets.INTERVALS_API_KEY }}
+        run: python3 scripts/ultra.py --out assets/ultra
       - name: Race bib and drop bag
         run: |
           python3 scripts/bib.py --out assets/bib
