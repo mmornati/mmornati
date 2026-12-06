@@ -35,6 +35,10 @@ ACTIVITY_FIELDS = "start_date_local,type,name,distance,moving_time,total_elevati
 FOOT = {"Run", "TrailRun", "VirtualRun", "Hike"}   # sports that count as the "ultra"
 RACE_YEARS = 5                                     # how far back races are looked up
 MAX_RACES = 5
+# Garmin cuts activity names at ~40 characters; give races their real name by date.
+RACE_NAMES = {
+    "2026-09-13": "Trail de la Côte d'Opale 110K",
+}
 
 THEMES = {
     "dark": {"bg": "#0d1117", "frame": "#30363d", "fg": "#e6edf3", "muted": "#8b949e", "grid": "#21262d",
@@ -76,6 +80,16 @@ def fetch(key, athlete, user, token):
     return activities, wellness, weeks
 
 
+def race_name(a):
+    """The race's proper name: an override by date, else the activity name
+    without emoji and stray separators."""
+    day = a["start_date_local"][:10]
+    if day in RACE_NAMES:
+        return RACE_NAMES[day]
+    name = "".join(ch for ch in (a.get("name") or "Race") if ord(ch) < 0x2000 or ch in "’–—")
+    return " ".join(name.replace(" - ", " · ").split()).strip(" ·") or "Race"
+
+
 def is_race(a):
     return bool(a.get("race")) or a.get("sub_type") == "RACE"
 
@@ -112,7 +126,7 @@ def summarise(activities, wellness, weeks):
         "best": (weeks[best][0][0], climb[best], commits[best]),
         "r": pearson(climb, commits),
         "race_weeks": race_weeks,
-        "races": [{"date": a["start_date_local"][:10], "name": (a.get("name") or "Race").strip(),
+        "races": [{"date": a["start_date_local"][:10], "name": race_name(a),
                    "km": (a.get("distance") or 0) / 1000, "dplus": a.get("total_elevation_gain") or 0}
                   for a in races],
     }
@@ -319,7 +333,10 @@ def main():
         except Exception as e:  # never publish an empty card because an API hiccuped
             print(f"warning: could not refresh the ultra card ({e}), keeping the current one", file=sys.stderr)
             return
-    write(args.out, render, summarise(activities, wellness, weeks))
+    summary = summarise(activities, wellness, weeks)
+    print(f"{len(activities)} activities, {summary['outings']} on foot in 12 months, "
+          f"{len(summary['races'])} races: {', '.join(r['date'] for r in summary['races']) or 'none'}")
+    write(args.out, render, summary)
 
 
 if __name__ == "__main__":
