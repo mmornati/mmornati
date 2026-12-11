@@ -99,16 +99,17 @@
 
 <!-- FEED:START -->
 <pre>
-* <b>072b0f1</b> 2026-12-09 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/a-zigbee-water-meter-and-leak-alerts-that-ask-before-they-shout/">A Zigbee water meter that survives power cuts, and leak alerts that ask…</a>
+| * <b>5d48657</b> 2026-12-10 (HEAD -&gt; toots, toot) <a href="https://techhub.social/@mmornati/117760748456064576">I check every unknown online shop before I pay: domain age, company…</a>
+|/
+* <b>260a99e</b> 2026-12-10 (blog) <a href="https://blog.mornati.net/two-cars-one-meter-telling-them-apart-by-their-charging-curve/">Two cars, one meter: telling them apart by their charging curve</a>
+* <b>7c4439f</b> 2026-12-10 (blog) <a href="https://blog.mornati.net/vigie-check-an-online-shop-before-you-pay/">Vigie: one click to know who you are about to give your card number to</a>
+* <b>072b0f1</b> 2026-12-09 (blog) <a href="https://blog.mornati.net/a-zigbee-water-meter-and-leak-alerts-that-ask-before-they-shout/">A Zigbee water meter that survives power cuts, and leak alerts that ask…</a>
 * <b>cbaefeb</b> 2026-12-08 (blog) <a href="https://blog.mornati.net/load-shedding-keep-the-house-under-the-linky-limit/">Load shedding at home: stay under the Linky's 18 kVA, one load at a time</a>
 * <b>ef19c0f</b> 2026-12-06 (blog) <a href="https://blog.mornati.net/peitho-slides-as-code-review-loop-for-coding-agents/">AI Writes My Slides in Minutes. Fixing One Word Shouldn't Rewrite the…</a>
 |\
 | * <b>f30ec29</b> 2026-12-05 (toot) <a href="https://techhub.social/@mmornati/117733303787283614">AI changed the way I make slides. I stopped fighting with slide…</a>
 | * <b>a4c68c0</b> 2026-12-04 (toot) <a href="https://techhub.social/@mmornati/117726631696697315">New post: open core (free edition + paid Enterprise tier with SSO…</a>
 |/
-* <b>c96e223</b> 2026-12-04 (blog) <a href="https://blog.mornati.net/open-source-plus-enterprise-a-model-ai-puts-under-pressure/">Open source + Enterprise: a business model AI puts under pressure</a>
-* <b>cbc5d1b</b> 2026-12-03 (blog) <a href="https://blog.mornati.net/velux-solar-shutters-and-frost-never-force-and-check-it-in-the-data/">Velux solar shutters and frost: never force, close before, open after</a>
-* <b>4b9b7ca</b> 2026-12-02 (blog) <a href="https://blog.mornati.net/one-valve-per-room-and-a-heat-pump-that-only-listens-to-demand/">One Valve per Room, and a Heat Pump That Only Listens to Demand</a>
 * <i>… older history on <a href="https://blog.mornati.net">blog.mornati.net</a></i>
 </pre>
 <!-- FEED:END -->
