@@ -99,7 +99,9 @@
 
 <!-- FEED:START -->
 <pre>
-* <b>8f26002</b> 2026-12-12 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/48-decision-models-in-three-months-jev-is-no-longer-alone-or-first/">48 Decision Models in Three Months: Jev Is No Longer Alone, and No…</a>
+* <b>8e50cef</b> 2026-12-13 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/a-pc-doing-too-much-the-same-alert-analysed-three-times-by-an-ai/">A PC doing too much: the same alert analysed three times by an AI, with…</a>
+* <b>4fe1bbf</b> 2026-12-13 (blog) <a href="https://blog.mornati.net/a-holiday-mode-that-knows-when-you-come-back/">A holiday mode that knows when you come back: a warm house on arrival…</a>
+* <b>8f26002</b> 2026-12-12 (blog) <a href="https://blog.mornati.net/48-decision-models-in-three-months-jev-is-no-longer-alone-or-first/">48 Decision Models in Three Months: Jev Is No Longer Alone, and No…</a>
 * <b>72bf1e0</b> 2026-12-12 (blog) <a href="https://blog.mornati.net/home-assistant-in-git-236-pull-requests-and-a-smoke-boot/">My Home Assistant lives in Git: 236 pull requests, a smoke boot, and…</a>
 |\
 | * <b>7191195</b> 2026-12-11 (toot) <a href="https://techhub.social/@mmornati/117769356147918737">📦 Moving house! From now on you'll find me at @mmornati@mastodon.social…</a>
@@ -109,8 +111,6 @@
 | * <b>5d48657</b> 2026-12-10 (toot) <a href="https://techhub.social/@mmornati/117760748456064576">I check every unknown online shop before I pay: domain age, company…</a>
 |/
 * <b>260a99e</b> 2026-12-10 (blog) <a href="https://blog.mornati.net/two-cars-one-meter-telling-them-apart-by-their-charging-curve/">Two cars, one meter: telling them apart by their charging curve</a>
-* <b>7c4439f</b> 2026-12-10 (blog) <a href="https://blog.mornati.net/vigie-check-an-online-shop-before-you-pay/">Vigie: one click to know who you are about to give your card number to</a>
-* <b>072b0f1</b> 2026-12-09 (blog) <a href="https://blog.mornati.net/a-zigbee-water-meter-and-leak-alerts-that-ask-before-they-shout/">A Zigbee water meter that survives power cuts, and leak alerts that ask…</a>
 * <i>… older history on <a href="https://blog.mornati.net">blog.mornati.net</a></i>
 </pre>
 <!-- FEED:END -->
