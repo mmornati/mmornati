@@ -99,7 +99,8 @@
 
 <!-- FEED:START -->
 <pre>
-* <b>ba3d7eb</b> 2026-12-14 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/an-agent-that-reads-my-home-assistant-mcp-locally/">An agent that reads my Home Assistant: what MCP gave this week's posts…</a>
+* <b>72f662e</b> 2026-12-15 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/why-an-llm-cannot-find-the-living-room-light/">Searching the house (1/4): why an LLM can't find the living room light</a>
+* <b>ba3d7eb</b> 2026-12-14 (blog) <a href="https://blog.mornati.net/an-agent-that-reads-my-home-assistant-mcp-locally/">An agent that reads my Home Assistant: what MCP gave this week's posts…</a>
 * <b>1a35f7d</b> 2026-12-14 (blog) <a href="https://blog.mornati.net/ordinary-attacks-security-explained-for-everyone/">Ordinary Attacks, Episode 0: Most Breaches Need No Genius</a>
 * <b>8e50cef</b> 2026-12-13 (blog) <a href="https://blog.mornati.net/a-pc-doing-too-much-the-same-alert-analysed-three-times-by-an-ai/">A PC doing too much: the same alert analysed three times by an AI, with…</a>
 * <b>4fe1bbf</b> 2026-12-13 (blog) <a href="https://blog.mornati.net/a-holiday-mode-that-knows-when-you-come-back/">A holiday mode that knows when you come back: a warm house on arrival…</a>
@@ -108,7 +109,6 @@
 |\
 | * <b>7191195</b> 2026-12-11 (toot) <a href="https://techhub.social/@mmornati/117769356147918737">📦 Moving house! From now on you'll find me at @mmornati@mastodon.social…</a>
 |/
-* <b>cc77afc</b> 2026-12-11 (blog) <a href="https://blog.mornati.net/my-damp-cellar-wins-every-day-a-dehumidifier-in-home-assistant/">My damp cellar wins every day: a dehumidifier, the solar surplus, and…</a>
 * <i>… older history on <a href="https://blog.mornati.net">blog.mornati.net</a></i>
 </pre>
 <!-- FEED:END -->
