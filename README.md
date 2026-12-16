@@ -99,16 +99,14 @@
 
 <!-- FEED:START -->
 <pre>
-* <b>72f662e</b> 2026-12-15 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/why-an-llm-cannot-find-the-living-room-light/">Searching the house (1/4): why an LLM can't find the living room light</a>
+* <b>e0bdb8d</b> 2026-12-16 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/the-fake-it-technician-on-the-phone/">Ordinary Attacks, Episode 1: The Fake Call to the IT Help Desk</a>
+* <b>72f662e</b> 2026-12-15 (blog) <a href="https://blog.mornati.net/why-an-llm-cannot-find-the-living-room-light/">Searching the house (1/4): why an LLM can't find the living room light</a>
 * <b>ba3d7eb</b> 2026-12-14 (blog) <a href="https://blog.mornati.net/an-agent-that-reads-my-home-assistant-mcp-locally/">An agent that reads my Home Assistant: what MCP gave this week's posts…</a>
 * <b>1a35f7d</b> 2026-12-14 (blog) <a href="https://blog.mornati.net/ordinary-attacks-security-explained-for-everyone/">Ordinary Attacks, Episode 0: Most Breaches Need No Genius</a>
 * <b>8e50cef</b> 2026-12-13 (blog) <a href="https://blog.mornati.net/a-pc-doing-too-much-the-same-alert-analysed-three-times-by-an-ai/">A PC doing too much: the same alert analysed three times by an AI, with…</a>
 * <b>4fe1bbf</b> 2026-12-13 (blog) <a href="https://blog.mornati.net/a-holiday-mode-that-knows-when-you-come-back/">A holiday mode that knows when you come back: a warm house on arrival…</a>
 * <b>8f26002</b> 2026-12-12 (blog) <a href="https://blog.mornati.net/48-decision-models-in-three-months-jev-is-no-longer-alone-or-first/">48 Decision Models in Three Months: Jev Is No Longer Alone, and No…</a>
 * <b>72bf1e0</b> 2026-12-12 (blog) <a href="https://blog.mornati.net/home-assistant-in-git-236-pull-requests-and-a-smoke-boot/">My Home Assistant lives in Git: 236 pull requests, a smoke boot, and…</a>
-|\
-| * <b>7191195</b> 2026-12-11 (toot) <a href="https://techhub.social/@mmornati/117769356147918737">📦 Moving house! From now on you'll find me at @mmornati@mastodon.social…</a>
-|/
 * <i>… older history on <a href="https://blog.mornati.net">blog.mornati.net</a></i>
 </pre>
 <!-- FEED:END -->
