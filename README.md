@@ -99,14 +99,14 @@
 
 <!-- FEED:START -->
 <pre>
-* <b>28d33ae</b> 2026-12-17 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/a-house-is-a-graph-ontology-explained-with-home-assistant/">Searching the house (2/4): a house is a graph</a>
+* <b>506a43e</b> 2026-12-18 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/what-we-paste-into-ai-assistants/">Ordinary Attacks, Episode 2: What We Paste Into AI Assistants</a>
+* <b>28d33ae</b> 2026-12-17 (blog) <a href="https://blog.mornati.net/a-house-is-a-graph-ontology-explained-with-home-assistant/">Searching the house (2/4): a house is a graph</a>
 * <b>cad3555</b> 2026-12-17 (blog) <a href="https://blog.mornati.net/an-open-notebook-why-i-write-and-build-so-much/">An open notebook: why I write and build so much</a>
 * <b>e0bdb8d</b> 2026-12-16 (blog) <a href="https://blog.mornati.net/the-fake-it-technician-on-the-phone/">Ordinary Attacks, Episode 1: The Fake Call to the IT Help Desk</a>
 * <b>72f662e</b> 2026-12-15 (blog) <a href="https://blog.mornati.net/why-an-llm-cannot-find-the-living-room-light/">Searching the house (1/4): why an LLM can't find the living room light</a>
 * <b>ba3d7eb</b> 2026-12-14 (blog) <a href="https://blog.mornati.net/an-agent-that-reads-my-home-assistant-mcp-locally/">An agent that reads my Home Assistant: what MCP gave this week's posts…</a>
 * <b>1a35f7d</b> 2026-12-14 (blog) <a href="https://blog.mornati.net/ordinary-attacks-security-explained-for-everyone/">Ordinary Attacks, Episode 0: Most Breaches Need No Genius</a>
 * <b>8e50cef</b> 2026-12-13 (blog) <a href="https://blog.mornati.net/a-pc-doing-too-much-the-same-alert-analysed-three-times-by-an-ai/">A PC doing too much: the same alert analysed three times by an AI, with…</a>
-* <b>4fe1bbf</b> 2026-12-13 (blog) <a href="https://blog.mornati.net/a-holiday-mode-that-knows-when-you-come-back/">A holiday mode that knows when you come back: a warm house on arrival…</a>
 * <i>… older history on <a href="https://blog.mornati.net">blog.mornati.net</a></i>
 </pre>
 <!-- FEED:END -->
