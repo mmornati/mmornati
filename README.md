@@ -99,14 +99,14 @@
 
 <!-- FEED:START -->
 <pre>
-* <b>e8a9f11</b> 2026-12-20 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/who-is-connected-to-your-home-router/">Ordinary Attacks, Episode 3: Who Is Connected to Your Home Router?</a>
+* <b>924f45b</b> 2026-12-21 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/words-and-meaning-hybrid-search-and-the-numbers/">Searching the house (4/4): words and meaning, hybrid search and the…</a>
+* <b>e8a9f11</b> 2026-12-20 (blog) <a href="https://blog.mornati.net/who-is-connected-to-your-home-router/">Ordinary Attacks, Episode 3: Who Is Connected to Your Home Router?</a>
 * <b>412bf59</b> 2026-12-19 (blog) <a href="https://blog.mornati.net/searching-by-meaning-embeddings-explained-with-home-assistant/">Searching the house (3/4): searching by meaning</a>
 * <b>506a43e</b> 2026-12-18 (blog) <a href="https://blog.mornati.net/what-we-paste-into-ai-assistants/">Ordinary Attacks, Episode 2: What We Paste Into AI Assistants</a>
 * <b>28d33ae</b> 2026-12-17 (blog) <a href="https://blog.mornati.net/a-house-is-a-graph-ontology-explained-with-home-assistant/">Searching the house (2/4): a house is a graph</a>
 * <b>cad3555</b> 2026-12-17 (blog) <a href="https://blog.mornati.net/an-open-notebook-why-i-write-and-build-so-much/">An open notebook: why I write and build so much</a>
 * <b>e0bdb8d</b> 2026-12-16 (blog) <a href="https://blog.mornati.net/the-fake-it-technician-on-the-phone/">Ordinary Attacks, Episode 1: The Fake Call to the IT Help Desk</a>
 * <b>72f662e</b> 2026-12-15 (blog) <a href="https://blog.mornati.net/why-an-llm-cannot-find-the-living-room-light/">Searching the house (1/4): why an LLM can't find the living room light</a>
-* <b>ba3d7eb</b> 2026-12-14 (blog) <a href="https://blog.mornati.net/an-agent-that-reads-my-home-assistant-mcp-locally/">An agent that reads my Home Assistant: what MCP gave this week's posts…</a>
 * <i>… older history on <a href="https://blog.mornati.net">blog.mornati.net</a></i>
 </pre>
 <!-- FEED:END -->
