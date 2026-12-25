@@ -99,14 +99,14 @@
 
 <!-- FEED:START -->
 <pre>
-* <b>4157600</b> 2026-12-24 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/grandmas-phone-five-texts-in-three-days/">Ordinary Attacks, Episode 5: Grandma's Phone, Five Texts in Three Days</a>
+* <b>ea74c1d</b> 2026-12-25 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/my-2026-in-numbers-from-cursor-to-teams-of-agents/">My 2026 in Numbers: From Cursor to Teams of Agents</a>
+* <b>4157600</b> 2026-12-24 (blog) <a href="https://blog.mornati.net/grandmas-phone-five-texts-in-three-days/">Ordinary Attacks, Episode 5: Grandma's Phone, Five Texts in Three Days</a>
 * <b>e4d2622</b> 2026-12-23 (blog) <a href="https://blog.mornati.net/i-write-my-posts-with-an-ai-changing-one-word-shouldnt-need-a-pull-request/">I Write My Posts with an AI. Changing One Word Shouldn't Need a Pull…</a>
 * <b>3c65513</b> 2026-12-22 (blog) <a href="https://blog.mornati.net/your-password-has-expired-the-fake-text-from-it/">Ordinary Attacks, Episode 4: "Your Password Has Expired", the Fake Text…</a>
 * <b>924f45b</b> 2026-12-21 (blog) <a href="https://blog.mornati.net/words-and-meaning-hybrid-search-and-the-numbers/">Searching the house (4/4): words and meaning, hybrid search and the…</a>
 * <b>e8a9f11</b> 2026-12-20 (blog) <a href="https://blog.mornati.net/who-is-connected-to-your-home-router/">Ordinary Attacks, Episode 3: Who Is Connected to Your Home Router?</a>
 * <b>412bf59</b> 2026-12-19 (blog) <a href="https://blog.mornati.net/searching-by-meaning-embeddings-explained-with-home-assistant/">Searching the house (3/4): searching by meaning</a>
 * <b>506a43e</b> 2026-12-18 (blog) <a href="https://blog.mornati.net/what-we-paste-into-ai-assistants/">Ordinary Attacks, Episode 2: What We Paste Into AI Assistants</a>
-* <b>28d33ae</b> 2026-12-17 (blog) <a href="https://blog.mornati.net/a-house-is-a-graph-ontology-explained-with-home-assistant/">Searching the house (2/4): a house is a graph</a>
 * <i>… older history on <a href="https://blog.mornati.net">blog.mornati.net</a></i>
 </pre>
 <!-- FEED:END -->
