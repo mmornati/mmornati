@@ -10,7 +10,7 @@
 <line x1="56" x2="904" y1="181.0" y2="181.0" stroke="#21262d" stroke-dasharray="2 5"/>
 <line x1="56" x2="904" y1="140.5" y2="140.5" stroke="#21262d" stroke-dasharray="2 5"/>
 <line x1="56" x2="904" y1="100.0" y2="100.0" stroke="#21262d" stroke-dasharray="2 5"/>
-<text x="50" y="104" fill="#7ee787" font-size="9" text-anchor="end">2,391</text><text x="910" y="104" fill="#ffb547" font-size="9">1028</text>
+<text x="50" y="104" fill="#7ee787" font-size="9" text-anchor="end">2,391</text><text x="910" y="104" fill="#ffb547" font-size="9">1030</text>
 <rect class="bar" style="animation-delay:0.02s" x="89.0" y="256.4" width="14.0" height="5.6" rx="1.5" fill="#3fb950" fill-opacity=".75"/>
 <rect class="bar" style="animation-delay:0.04s" x="105.0" y="257.7" width="14.0" height="4.3" rx="1.5" fill="#3fb950" fill-opacity=".75"/>
 <rect class="bar" style="animation-delay:0.05s" x="121.0" y="257.0" width="14.0" height="5.0" rx="1.5" fill="#3fb950" fill-opacity=".75"/>
@@ -57,7 +57,7 @@
 <rect class="bar" style="animation-delay:0.61s" x="873.0" y="258.5" width="14.0" height="3.5" rx="1.5" fill="#3fb950" fill-opacity=".75"/>
 <rect class="bar" style="animation-delay:0.62s" x="889.0" y="258.9" width="14.0" height="3.1" rx="1.5" fill="#3fb950" fill-opacity=".75"/>
 <g class="drop" style="animation-delay:1.2s"><line x1="656.0" x2="656.0" y1="143.3" y2="129.3" stroke="#f85149" stroke-width="1.4"/><path d="M656.0,129.3 l9,3.5 l-9,3.5 z" fill="#f85149"/></g>
-<path class="line" pathLength="1" d="M64.0,237.7 L80.0,257.7 L96.0,232.2 L112.0,258.7 L128.0,252.1 L144.0,260.0 L160.0,249.2 L176.0,215.4 L192.0,251.0 L208.0,260.7 L224.0,261.7 L240.0,255.4 L256.0,256.3 L272.0,249.7 L288.0,256.6 L304.0,259.6 L320.0,261.7 L336.0,237.6 L352.0,222.8 L368.0,213.8 L384.0,196.6 L400.0,222.1 L416.0,246.6 L432.0,246.7 L448.0,246.7 L464.0,241.5 L480.0,247.7 L496.0,246.4 L512.0,229.4 L528.0,254.3 L544.0,251.4 L560.0,258.2 L576.0,242.9 L592.0,132.6 L608.0,261.2 L624.0,246.9 L640.0,204.2 L656.0,254.1 L672.0,195.7 L688.0,209.4 L704.0,221.2 L720.0,205.9 L736.0,169.0 L752.0,128.5 L768.0,188.4 L784.0,124.1 L800.0,161.1 L816.0,115.1 L832.0,100.0 L848.0,168.6 L864.0,203.2 L880.0,196.3 L896.0,112.9" fill="none" stroke="#ffb547" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="line" pathLength="1" d="M64.0,237.8 L80.0,257.8 L96.0,232.3 L112.0,258.7 L128.0,252.1 L144.0,260.0 L160.0,249.3 L176.0,215.4 L192.0,251.0 L208.0,260.7 L224.0,261.7 L240.0,255.4 L256.0,256.3 L272.0,249.7 L288.0,256.7 L304.0,259.6 L320.0,261.7 L336.0,237.6 L352.0,222.8 L368.0,213.9 L384.0,196.7 L400.0,222.2 L416.0,246.6 L432.0,246.7 L448.0,246.7 L464.0,241.6 L480.0,247.7 L496.0,246.4 L512.0,229.4 L528.0,254.3 L544.0,251.5 L560.0,258.2 L576.0,243.0 L592.0,132.9 L608.0,261.2 L624.0,246.9 L640.0,204.3 L656.0,254.1 L672.0,195.8 L688.0,209.5 L704.0,221.3 L720.0,206.0 L736.0,169.2 L752.0,128.8 L768.0,188.5 L784.0,124.4 L800.0,161.3 L816.0,115.4 L832.0,100.3 L848.0,168.7 L864.0,203.3 L880.0,196.4 L896.0,100.0" fill="none" stroke="#ffb547" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
 <line x1="56" x2="904" y1="262" y2="262" stroke="#21262d"/>
 <text x="72.0" y="276" fill="#8b949e" font-size="9">Jan</text>
 <text x="136.0" y="276" fill="#8b949e" font-size="9">Feb</text>
