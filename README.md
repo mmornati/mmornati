@@ -99,14 +99,14 @@
 
 <!-- FEED:START -->
 <pre>
-* <b>2851fda</b> 2026-12-30 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/the-secret-forgotten-in-the-history/">Ordinary Attacks, Episode 8: The Secret Forgotten in the History</a>
+* <b>22e1380</b> 2027-01-01 (HEAD -&gt; main, blog) <a href="https://blog.mornati.net/monday-612-am-the-ransomware/">Ordinary Attacks, Episode 9: Monday, 6:12 am, the Ransomware</a>
+* <b>2851fda</b> 2026-12-30 (blog) <a href="https://blog.mornati.net/the-secret-forgotten-in-the-history/">Ordinary Attacks, Episode 8: The Secret Forgotten in the History</a>
 * <b>f879353</b> 2026-12-29 (blog) <a href="https://blog.mornati.net/cli-or-mcp-stop-guessing-measure/">CLI or MCP? Stop Guessing, Measure</a>
 * <b>7f7338a</b> 2026-12-28 (blog) <a href="https://blog.mornati.net/the-chatbot-that-promises-anything/">Ordinary Attacks, Episode 7: The Chatbot That Promises Anything</a>
 * <b>719886b</b> 2026-12-26 (blog) <a href="https://blog.mornati.net/one-password-a-thousand-doors/">Ordinary Attacks, Episode 6: One Password, a Thousand Doors</a>
 * <b>ea74c1d</b> 2026-12-25 (blog) <a href="https://blog.mornati.net/my-2026-in-numbers-from-cursor-to-teams-of-agents/">My 2026 in Numbers: From Cursor to Teams of Agents</a>
 * <b>4157600</b> 2026-12-24 (blog) <a href="https://blog.mornati.net/grandmas-phone-five-texts-in-three-days/">Ordinary Attacks, Episode 5: Grandma's Phone, Five Texts in Three Days</a>
 * <b>e4d2622</b> 2026-12-23 (blog) <a href="https://blog.mornati.net/i-write-my-posts-with-an-ai-changing-one-word-shouldnt-need-a-pull-request/">I Write My Posts with an AI. Changing One Word Shouldn't Need a Pull…</a>
-* <b>3c65513</b> 2026-12-22 (blog) <a href="https://blog.mornati.net/your-password-has-expired-the-fake-text-from-it/">Ordinary Attacks, Episode 4: "Your Password Has Expired", the Fake Text…</a>
 * <i>… older history on <a href="https://blog.mornati.net">blog.mornati.net</a></i>
 </pre>
 <!-- FEED:END -->
